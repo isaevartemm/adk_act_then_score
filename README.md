@@ -8,8 +8,6 @@ ADK Act Then Score is a platform for running experiments with large language mod
 
 You can rescore a saved trajectory without running the browser agent again. Some REAL tasks use a separate paid judge.
 
-Based on [adk_webarena_agent at f49a758](https://github.com/isaevartemm/adk_webarena_agent/tree/f49a7589fe339afc8ecedad6d36ee6e84c8ea909), with model profiles and REAL support from the later local implementation.
-
 ## Table of contents
 
 - [Project layout](#project-layout)
