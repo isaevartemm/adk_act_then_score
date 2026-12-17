@@ -1,0 +1,29 @@
+# Preset model configurations for the ADK web agent.
+# Select with WEBAGENT_MODEL_PROFILE (default: default).
+# Per-field env overrides: WEBAGENT_MODEL_PROVIDER, WEBAGENT_MODEL_NAME,
+# WEBAGENT_MODEL_API_KEY, WEBAGENT_MODEL_API_BASE.
+
+# Optional aliases: map common mistakes (model ids) to profile names.
+profile_aliases:
+  claude-haiku-4-5: claude-haiku
+  claude-haiku-4-5-20251001: claude-haiku
+
+profiles:
+  default:
+    provider: openai
+    model_name: gpt-6-luna
+    api_key_env: OPENAI_API_KEY
+    api_base_env: OPENAI_API_BASE
+
+  claude-haiku:
+    provider: anthropic
+    model_name: claude-haiku-4-5
+    api_key_env: ANTHROPIC_API_KEY
+
+  local-vllm:
+    provider: litellm_local
+    model_name: meta-llama/Llama-3.1-8B-Instruct
+    api_key_env: LITELLM_LOCAL_API_KEY
+    api_key_default: not-needed
+    api_base_env: LITELLM_LOCAL_API_BASE
+    api_base_default: http://localhost:7999/v1
